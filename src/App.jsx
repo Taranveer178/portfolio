@@ -616,7 +616,7 @@ function PortfolioApp() {
       : portfolioProjects.filter((p) => p.category === featureCategory);
 
   return (
-    <div className="landing-page relative min-h-screen overflow-x-hidden bg-[#F4F7FC] font-sans text-slate-900 selection:bg-blue-600 selection:text-white">
+    <div className="landing-page relative min-h-screen [overflow-x:clip] bg-[#F4F7FC] font-sans text-slate-900 selection:bg-blue-600 selection:text-white">
       {/* Import Poppins and Playfair Display fonts */}
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap');
