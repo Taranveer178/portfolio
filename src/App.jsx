@@ -256,6 +256,23 @@ const portfolioProjects = [
     secondaryText: 'GitHub Profile',
   },
   {
+    id: 'glam-by-anmi',
+    category: 'frontend',
+    prominent: true,
+    title: 'Glam By Anmi – Hair & Design Studio',
+    badge: 'BUSINESS WEBSITE • LIVE',
+    tech: 'React JS, Vite, JavaScript, HTML5, CSS3',
+    desc: 'A modern, visually polished website for Glam By Anmi, a premium hair and nail studio in Sirsa, Haryana. The experience showcases salon services, before-and-after transformations, artist profiles, testimonials, and appointment requests in a responsive interface.',
+    tags: ['React.js', 'Vite', 'JavaScript', 'Responsive Design', 'Gallery', 'Appointments'],
+    metrics: [
+      { label: 'Services', val: 'Hair care, styling, nail extensions & artistry' },
+      { label: 'Highlights', val: 'Transformation gallery, testimonials & artist profiles' },
+      { label: 'Experience', val: 'Optimized for mobile and desktop' },
+    ],
+    link: 'https://glambyanmi.in',
+    linkText: 'Visit Live Website (glambyanmi.in)',
+  },
+  {
     id: 'rag-bot',
     category: 'ai',
     prominent: true,
@@ -306,20 +323,6 @@ const portfolioProjects = [
     ],
     link: 'https://vibely.taranveer.in/',
     linkText: 'Open Vibely',
-  },
-  {
-    id: 'cms-commerce',
-    category: 'cms',
-    prominent: false,
-    title: 'E-Commerce Storefronts & Custom CMS Work',
-    badge: 'SHOPIFY & WORDPRESS',
-    tech: 'Shopify Liquid, WordPress, WooCommerce, PHP, CSS3',
-    desc: 'Custom theme development, checkout optimizations, and custom page templates developed across Shopify and WordPress platforms, ensuring fast mobile loading and clean, structured content management.',
-    tags: ['Shopify Liquid', 'WordPress', 'WooCommerce', 'Custom PHP', 'Responsive'],
-    metrics: [
-      { label: 'Platforms', val: 'Shopify, WordPress, Wix, Squarespace' },
-      { label: 'Theme Architecture', val: 'Custom Liquid & PHP hooks' },
-    ],
   },
 ];
 
