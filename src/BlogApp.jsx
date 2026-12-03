@@ -364,11 +364,6 @@ function BlogFooter() {
 function BlogLayout({ children }) {
   return (
     <div className="min-h-screen [overflow-x:clip] bg-[#F8FAFC] font-sans text-slate-900 selection:bg-blue-200">
-      <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
-        .font-serif { font-family: 'Playfair Display', Georgia, serif; }
-        .font-sans { font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
-      `}</style>
       <BlogHeader />
       {children}
       <BlogFooter />
